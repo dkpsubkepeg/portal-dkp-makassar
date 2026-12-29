@@ -100,7 +100,7 @@
 </head>
 <body class="theme-emerald min-h-screen text-slate-800 font-sans antialiased transition-colors duration-300">
 
-    <!-- Notifikasi Toast (Pengganti alert) -->
+    <!-- Notifikasi Toast -->
     <div id="toast-container" class="fixed top-4 right-4 z-50 flex flex-col gap-2 max-w-xs w-full pointer-events-none"></div>
 
     <!-- Navbar / Header Atas -->
@@ -138,7 +138,6 @@
 
     <!-- Konten Utama -->
     <main class="max-w-4xl mx-auto px-4 py-6 pb-24">
-        
         <!-- Navigasi Tab -->
         <div class="bg-white p-1.5 rounded-2xl shadow-sm border border-emerald-100 flex mb-6 max-w-md mx-auto">
             <button onclick="switchTab('links')" id="tab-btn-links" class="flex-1 py-2.5 px-4 rounded-xl text-sm font-semibold flex items-center justify-center gap-2 transition bg-emerald-600 text-white shadow-sm">
@@ -151,11 +150,8 @@
             </button>
         </div>
 
-        <!-- ============================================== -->
-        <!-- TAB 1: LINKTREE FLEKSIBEL                      -->
-        <!-- ============================================== -->
+        <!-- TAB 1: LINKTREE FLEKSIBEL -->
         <section id="tab-links" class="tab-content active">
-            <!-- Kartu Profil Portal -->
             <div class="text-center mb-6">
                 <div class="relative inline-block mb-3">
                     <div class="w-24 h-24 rounded-full bg-gradient-to-tr from-emerald-600 to-teal-400 p-1 shadow-lg mx-auto">
@@ -172,7 +168,6 @@
                 <p id="profile-desc-display" class="text-xs sm:text-sm text-slate-600 max-w-lg mx-auto mt-1">Akses cepat dokumen, presensi, layanan kepegawaian, dan tautan penting Bagian Umum & Kepegawaian.</p>
             </div>
 
-            <!-- Baris Kontrol Admin (Hanya muncul saat Mode Kelola aktif) -->
             <div id="link-admin-bar" class="hidden mb-4 p-3 rounded-2xl bg-emerald-50 border border-emerald-200 flex flex-wrap items-center justify-center gap-2">
                 <button onclick="openLinkModal()" class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold flex items-center gap-1.5 shadow-sm cursor-pointer">
                     <i class="fa-solid fa-plus"></i> Tambah Tautan
@@ -185,16 +180,12 @@
                 </button>
             </div>
 
-            <!-- Daftar Tombol Linktree -->
             <div id="links-container" class="flex flex-col gap-3 max-w-xl mx-auto"></div>
         </section>
 
-        <!-- ============================================== -->
-        <!-- TAB 2: AGENDA KANTOR & KALENDER                -->
-        <!-- ============================================== -->
+        <!-- TAB 2: AGENDA KANTOR & KALENDER -->
         <section id="tab-agenda" class="tab-content">
             <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
-                <!-- Kolom Kiri: Kalender Bulanan -->
                 <div class="md:col-span-5">
                     <div class="bg-white rounded-3xl p-4 sm:p-5 shadow-sm border border-emerald-100 sticky top-20">
                         <div class="flex items-center justify-between mb-4">
@@ -223,7 +214,6 @@
                     </div>
                 </div>
 
-                <!-- Kolom Kanan: Daftar Agenda -->
                 <div class="md:col-span-7">
                     <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
                         <div>
@@ -238,12 +228,9 @@
                 </div>
             </div>
         </section>
-
     </main>
 
-    <!-- ============================================== -->
-    <!-- MODAL: LOGIN ADMIN                             -->
-    <!-- ============================================== -->
+    <!-- MODAL: LOGIN ADMIN -->
     <div id="modal-admin-login" class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
         <div class="bg-white rounded-3xl max-w-sm w-full p-6 shadow-2xl">
             <div class="flex items-center justify-between mb-4">
@@ -260,9 +247,7 @@
         </div>
     </div>
 
-    <!-- ============================================== -->
-    <!-- MODAL: EDIT PROFIL & FOTO                      -->
-    <!-- ============================================== -->
+    <!-- MODAL: EDIT PROFIL & FOTO -->
     <div id="modal-profile" class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
         <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl max-h-[90vh] overflow-y-auto">
             <div class="flex items-center justify-between mb-4">
@@ -300,9 +285,7 @@
         </div>
     </div>
 
-    <!-- ============================================== -->
-    <!-- MODAL: PILIH TEMA                              -->
-    <!-- ============================================== -->
+    <!-- MODAL: PILIH TEMA -->
     <div id="modal-theme" class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
         <div class="bg-white rounded-3xl max-w-sm w-full p-6 shadow-2xl">
             <div class="flex items-center justify-between mb-4">
@@ -320,9 +303,7 @@
         </div>
     </div>
 
-    <!-- ============================================== -->
-    <!-- MODAL: TAMBAH / EDIT TAUTAN                    -->
-    <!-- ============================================== -->
+    <!-- MODAL: TAMBAH / EDIT TAUTAN -->
     <div id="modal-link" class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
         <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl max-h-[90vh] overflow-y-auto">
             <div class="flex items-center justify-between mb-4">
@@ -401,9 +382,7 @@
         </div>
     </div>
 
-    <!-- ============================================== -->
-    <!-- MODAL: TAMBAH / EDIT AGENDA                    -->
-    <!-- ============================================== -->
+    <!-- MODAL: TAMBAH / EDIT AGENDA -->
     <div id="modal-agenda" class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
         <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl max-h-[90vh] overflow-y-auto">
             <div class="flex items-center justify-between mb-4">
@@ -447,9 +426,7 @@
         </div>
     </div>
 
-    <!-- ============================================== -->
-    <!-- MODAL: KONEKSI GOOGLE SPREADSHEET              -->
-    <!-- ============================================== -->
+    <!-- MODAL: KONEKSI GOOGLE SPREADSHEET -->
     <div id="modal-settings" class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
         <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl">
             <div class="flex items-center justify-between mb-4">
@@ -465,9 +442,7 @@
         </div>
     </div>
 
-    <!-- ============================================== -->
-    <!-- MODAL: NOTIFIKASI POP UP AGENDA HARI-H         -->
-    <!-- ============================================== -->
+    <!-- MODAL: NOTIFIKASI POP UP AGENDA HARI-H -->
     <div id="modal-today-agenda" class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
         <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl max-h-[85vh] overflow-y-auto">
             <div class="flex items-center justify-between mb-3">
@@ -485,9 +460,7 @@
                 </button>
             </div>
             
-            <div id="today-notif-list" class="flex flex-col gap-3 my-4">
-                <!-- Daftar agenda hari ini dirender otomatis -->
-            </div>
+            <div id="today-notif-list" class="flex flex-col gap-3 my-4"></div>
 
             <div class="flex gap-2 mt-2">
                 <button onclick="closeModal('modal-today-agenda'); switchTab('agenda'); goToToday();" class="flex-1 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm shadow-sm cursor-pointer">
@@ -500,20 +473,16 @@
         </div>
     </div>
 
-    <!-- ============================================== -->
-    <!-- LOGIKA JAVASCRIPT                              -->
-    <!-- ============================================== -->
     <script>
         // --- KONFIGURASI & STATE ---
-        // Anda dapat menempelkan URL Web App Google Apps Script secara permanen di bawah ini jika sudah di-deploy
-        const DEFAULT_API_URL = "https://script.google.com/macros/s/AKfycbxNsqy124wUtVJ1XRyGZ-yue59lqfx0u3Ablm_095nOAk9sEmttd6t_6O7v-DBUsGQsXg/exec"; 
-        let apiUrl = localStorage.getItem('dkp_api_url') || DEFAULT_API_URL;
+        // Tempelkan URL Web App Google Apps Script (berakhiran /exec) di bawah ini:
+        const DEFAULT_API_URL = "";
+        let apiUrl = (localStorage.getItem('dkp_api_url') || DEFAULT_API_URL || '').trim();
 
         let isEditMode = false;
         let currentDate = new Date();
         let selectedDateFilter = null;
 
-        // Data Default Awal (Jika LocalStorage kosong)
         const defaultLinks = [
             { id: 'lnk-1', title: 'Presensi Online ASN Makassar', subtitle: 'Absensi harian pagi & sore', url: 'https://makassarkota.go.id', shape: 'rounded-2xl', animation: 'anim-glow', color: 'emerald', icon: 'fa-solid fa-fingerprint' },
             { id: 'lnk-2', title: 'Portal Kepegawaian (BKPSDM)', subtitle: 'Layanan pangkat, cuti & berkas ASN', url: 'https://bkpsdm.makassarkota.go.id', shape: 'rounded-full', animation: 'anim-none', color: 'teal', icon: 'fa-solid fa-users' },
@@ -544,7 +513,6 @@
         };
         let tempAvatarData = '';
 
-        // --- INISIALISASI SAAT HALAMAN DIMUAT ---
         document.addEventListener('DOMContentLoaded', () => {
             const sheetsInput = document.getElementById('sheets-api-url');
             if (sheetsInput) sheetsInput.value = apiUrl;
@@ -561,7 +529,6 @@
             }
         });
 
-        // --- NAVIGASI TAB ---
         function switchTab(tab) {
             const linksTab = document.getElementById('tab-links');
             const agendaTab = document.getElementById('tab-agenda');
@@ -641,7 +608,6 @@
             renderLinks();
         }
 
-        // --- PROFIL, FOTO GALERI & TEMA ---
         function renderProfile() {
             const titleEl = document.getElementById('profile-title-display');
             const descEl = document.getElementById('profile-desc-display');
@@ -708,7 +674,7 @@
             if (newPass) {
                 profile.adminPass = newPass;
             }
-            localStorage.setItem('dkp_profile', JSON.stringify(profile));
+            persistData('profile');
             renderProfile();
             closeModal('modal-profile');
             showToast('Profil & foto berhasil diperbarui!');
@@ -720,12 +686,12 @@
             profile.theme = themeName;
             localStorage.setItem('dkp_profile', JSON.stringify(profile));
             if (notify) {
+                if (apiUrl) syncToSheets('profile');
                 closeModal('modal-theme');
                 showToast('Tema tampilan berhasil diubah!');
             }
         }
 
-        // --- RENDER & KELOLA LINKTREE ---
         function getColorClasses(color) {
             const map = {
                 emerald: 'bg-gradient-to-r from-emerald-600 to-emerald-500 text-white border-emerald-600 shadow-emerald-200',
@@ -738,6 +704,46 @@
                 white: 'bg-white text-slate-800 border-slate-200 hover:border-emerald-300 shadow-slate-100'
             };
             return map[color] || map.emerald;
+        }
+
+        function normalizeIconClass(icon) {
+            if (!icon) return 'fa-solid fa-link';
+            const trimmed = String(icon).trim();
+            if (trimmed.includes('fa-')) return trimmed;
+            const alias = {
+                'chart-line': 'fa-solid fa-chart-line',
+                'users': 'fa-solid fa-users',
+                'folder-open': 'fa-solid fa-folder-open'
+            };
+            return alias[trimmed] || `fa-solid fa-${trimmed}`;
+        }
+
+        function normalizeColorKey(color) {
+            if (!color) return 'emerald';
+            const c = String(color).toLowerCase();
+            if (c.startsWith('#')) return 'emerald';
+            return c;
+        }
+
+        function normalizeShapeClass(shape) {
+            const map = {
+                rounded: 'rounded-2xl',
+                pill: 'rounded-full',
+                square: 'rounded-none'
+            };
+            return map[shape] || shape || 'rounded-2xl';
+        }
+
+        function normalizeAnimClass(anim) {
+            const map = {
+                'fade-in': 'anim-none',
+                'slide-up': 'anim-zoom',
+                'pulse': 'anim-pulse',
+                'bounce': 'anim-bounce',
+                'glow': 'anim-glow',
+                'float': 'anim-float'
+            };
+            return map[anim] || anim || 'anim-none';
         }
 
         function renderLinks() {
@@ -754,18 +760,21 @@
                 const wrapper = document.createElement('div');
                 wrapper.className = 'flex items-center gap-2';
 
-                // Tombol Akses Utama
                 const linkEl = document.createElement('a');
                 linkEl.href = item.url;
                 linkEl.target = '_blank';
                 linkEl.rel = 'noopener noreferrer';
-                const colorClass = getColorClasses(item.color);
-                const subColor = item.color === 'white' ? 'text-slate-500' : 'text-white/80';
+                const colorKey = normalizeColorKey(item.color);
+                const colorClass = getColorClasses(colorKey);
+                const subColor = colorKey === 'white' ? 'text-slate-500' : 'text-white/80';
+                const shapeClass = normalizeShapeClass(item.shape);
+                const animClass = normalizeAnimClass(item.animation);
+                const iconClass = normalizeIconClass(item.icon);
                 
-                linkEl.className = `flex-1 p-4 border shadow-md flex items-center gap-4 ${item.shape} ${item.animation} ${colorClass}`;
+                linkEl.className = `flex-1 p-4 border shadow-md flex items-center gap-4 ${shapeClass} ${animClass} ${colorClass}`;
                 linkEl.innerHTML = `
-                    <div class="w-10 h-10 rounded-xl ${item.color === 'white' ? 'bg-emerald-50 text-emerald-600' : 'bg-white/20 text-white'} flex items-center justify-center shrink-0">
-                        <i class="${item.icon} text-lg"></i>
+                    <div class="w-10 h-10 rounded-xl ${colorKey === 'white' ? 'bg-emerald-50 text-emerald-600' : 'bg-white/20 text-white'} flex items-center justify-center shrink-0">
+                        <i class="${escapeHtml(iconClass)} text-lg"></i>
                     </div>
                     <div class="flex-1 min-w-0 text-left">
                         <div class="font-bold text-sm sm:text-base truncate">${escapeHtml(item.title)}</div>
@@ -776,7 +785,6 @@
 
                 wrapper.appendChild(linkEl);
 
-                // Kontrol Edit & Urutkan (Hanya muncul saat Mode Kelola aktif)
                 if (isEditMode) {
                     const controls = document.createElement('div');
                     controls.className = 'flex flex-col gap-1 shrink-0';
@@ -807,10 +815,10 @@
                 document.getElementById('link-title').value = item.title;
                 document.getElementById('link-url').value = item.url;
                 document.getElementById('link-subtitle').value = item.subtitle || '';
-                document.getElementById('link-shape').value = item.shape;
-                document.getElementById('link-animation').value = item.animation;
-                document.getElementById('link-color').value = item.color;
-                document.getElementById('link-icon').value = item.icon;
+                document.getElementById('link-shape').value = normalizeShapeClass(item.shape);
+                document.getElementById('link-animation').value = normalizeAnimClass(item.animation);
+                document.getElementById('link-color').value = normalizeColorKey(item.color);
+                document.getElementById('link-icon').value = normalizeIconClass(item.icon);
             } else {
                 document.getElementById('modal-link-title').textContent = 'Tambah Tautan Baru';
                 document.getElementById('link-id').value = '';
@@ -862,7 +870,6 @@
             renderLinks();
         }
 
-        // --- KALENDER & AGENDA ---
         function renderCalendar() {
             const year = currentDate.getFullYear();
             const month = currentDate.getMonth();
@@ -879,12 +886,10 @@
             if (!grid) return;
             grid.innerHTML = '';
 
-            // Kotak kosong sebelum tanggal 1
             for (let i = 0; i < firstDay; i++) {
                 grid.innerHTML += `<div class="h-10"></div>`;
             }
 
-            // Tanggal 1 s/d akhir bulan
             for (let day = 1; day <= daysInMonth; day++) {
                 const dateISO = `${year}-${String(month + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
                 const hasAgenda = agendas.some(a => a.tanggal === dateISO);
@@ -1058,7 +1063,6 @@
             showToast('Agenda dihapus.', 'info');
         }
 
-        // --- NOTIFIKASI POP UP AGENDA HARI-H ---
         function checkTodayAgendas(autoPopup = false) {
             const todayISO = formatDateISO(new Date());
             const todayList = agendas
@@ -1066,6 +1070,7 @@
                 .sort((a, b) => (a.jam || '').localeCompare(b.jam || ''));
 
             const badge = document.getElementById('bell-badge');
+            if (!badge) return;
             if (todayList.length > 0) {
                 badge.textContent = todayList.length;
                 badge.classList.remove('hidden');
@@ -1123,10 +1128,45 @@
             openModal('modal-today-agenda');
         }
 
-        // --- SINKRONISASI GOOGLE SPREADSHEET ---
+        // --- NORMALISASI & SINKRONISASI GOOGLE SPREADSHEET ---
+        function normalizeLinkRow(row) {
+            return {
+                id: row.id || row.ID || ('lnk-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6)),
+                title: row.title || row.Judul || '',
+                subtitle: row.subtitle || row.Subjudul || '',
+                url: row.url || row.URL || '#',
+                shape: normalizeShapeClass(row.shape || row.Bentuk || 'rounded-2xl'),
+                animation: normalizeAnimClass(row.animation || row.Animasi || 'anim-none'),
+                color: normalizeColorKey(row.color || row.Warna || 'emerald'),
+                icon: normalizeIconClass(row.icon || row.Ikon || 'fa-solid fa-link')
+            };
+        }
+
+        function normalizeAgendaRow(row) {
+            const rawDate = row.tanggal || row.Tanggal || '';
+            let isoDate = rawDate;
+            if (rawDate) {
+                const parsed = new Date(rawDate);
+                if (!isNaN(parsed.getTime())) {
+                    isoDate = formatDateISO(parsed);
+                }
+            }
+            return {
+                id: row.id || row.ID || ('agd-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6)),
+                pegawai: row.pegawai || row['Nama Pegawai'] || '',
+                kegiatan: row.kegiatan || row['Nama Kegiatan/Acara'] || '',
+                tanggal: isoDate,
+                jam: row.jam || row.Jam || '',
+                tempat: row.tempat || row.Tempat || '',
+                maps: row.maps || row['Link Google Map'] || '',
+                pakaian: row.pakaian || row.Pakaian || ''
+            };
+        }
+
         function persistData(type) {
             localStorage.setItem('dkp_links', JSON.stringify(links));
             localStorage.setItem('dkp_agendas', JSON.stringify(agendas));
+            localStorage.setItem('dkp_profile', JSON.stringify(profile));
 
             if (apiUrl) {
                 syncToSheets(type);
@@ -1135,19 +1175,37 @@
 
         async function fetchFromSheets() {
             try {
-                const res = await fetch(apiUrl);
+                const separator = apiUrl.includes('?') ? '&' : '?';
+                const res = await fetch(`${apiUrl}${separator}action=all`);
                 const json = await res.json();
-                if (json.links) {
-                    links = json.links;
+                if (json.ok === false) throw new Error(json.error || 'Respons Sheets gagal');
+
+                if (Array.isArray(json.links) && json.links.length > 0) {
+                    links = json.links.map(normalizeLinkRow);
                     localStorage.setItem('dkp_links', JSON.stringify(links));
                     renderLinks();
                 }
-                if (json.agendas) {
-                    agendas = json.agendas;
+                if (Array.isArray(json.agendas) && json.agendas.length > 0) {
+                    agendas = json.agendas.map(normalizeAgendaRow);
                     localStorage.setItem('dkp_agendas', JSON.stringify(agendas));
                     renderCalendar();
                     renderAgendas();
+                    checkTodayAgendas(false);
                 }
+                if (json.settings && typeof json.settings === 'object') {
+                    profile = {
+                        ...profile,
+                        title: json.settings.portalTitle || profile.title,
+                        desc: json.settings.portalSubtitle || profile.desc,
+                        avatar: json.settings.profileImageUrl || profile.avatar,
+                        theme: json.settings.theme || profile.theme,
+                        adminPass: json.settings.adminPin || profile.adminPass
+                    };
+                    localStorage.setItem('dkp_profile', JSON.stringify(profile));
+                    applyTheme(profile.theme || 'emerald', false);
+                    renderProfile();
+                }
+                updateSyncBadge();
                 showToast('Data tersinkronisasi dari Google Sheets!');
             } catch (err) {
                 console.error(err);
@@ -1157,13 +1215,41 @@
 
         async function syncToSheets(type) {
             try {
-                const payload = type === 'links' ? { action: 'saveLinks', data: links } : { action: 'saveAgendas', data: agendas };
-                await fetch(apiUrl, {
+                const payload = type === 'links'
+                    ? { action: 'saveLinks', data: links }
+                    : type === 'agendas'
+                        ? { action: 'saveAgendas', data: agendas }
+                        : type === 'profile'
+                            ? {
+                                action: 'saveSettings',
+                                settings: {
+                                    portalTitle: profile.title,
+                                    portalSubtitle: profile.desc,
+                                    adminPin: profile.adminPass,
+                                    theme: profile.theme,
+                                    profileImageUrl: profile.avatar
+                                }
+                            }
+                            : {
+                                action: 'syncAll',
+                                links,
+                                agendas,
+                                settings: {
+                                    portalTitle: profile.title,
+                                    portalSubtitle: profile.desc,
+                                    adminPin: profile.adminPass,
+                                    theme: profile.theme,
+                                    profileImageUrl: profile.avatar
+                                }
+                            };
+
+                const res = await fetch(apiUrl, {
                     method: 'POST',
-                    mode: 'no-cors',
                     headers: { 'Content-Type': 'text/plain;charset=utf-8' },
                     body: JSON.stringify(payload)
                 });
+                const json = await res.json();
+                if (json.ok === false) throw new Error(json.error || 'Gagal menyimpan ke Sheets');
             } catch (err) {
                 console.error(err);
                 showToast('Gagal menyinkronkan ke Google Sheets.', 'error');
@@ -1194,6 +1280,7 @@
 
         function updateSyncBadge() {
             const badge = document.getElementById('btn-sync-status');
+            if (!badge) return;
             if (apiUrl) {
                 badge.className = 'text-xs px-3 py-1.5 rounded-full bg-emerald-100 text-emerald-800 font-medium flex items-center gap-1.5 hover:bg-emerald-200 transition cursor-pointer';
                 badge.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-500"></span><span class="hidden sm:inline">Terhubung Sheets</span>`;
@@ -1203,7 +1290,6 @@
             }
         }
 
-        // --- UTILITAS ---
         function showToast(message, type = 'success') {
             const container = document.getElementById('toast-container');
             if (!container) return;
@@ -1241,15 +1327,18 @@
         }
         function formatTanggalIndo(dateISO) {
             if (!dateISO) return '';
-            const [y, m, d] = dateISO.split('-');
-            const dateObj = new Date(y, m - 1, d);
+            const parts = String(dateISO).split('-');
+            if (parts.length !== 3) return String(dateISO);
+            const [y, m, d] = parts;
+            const dateObj = new Date(Number(y), Number(m) - 1, Number(d));
+            if (isNaN(dateObj.getTime())) return String(dateISO);
             const hari = ['Minggu', 'Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat', 'Sabtu'][dateObj.getDay()];
             const bulan = ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des'][dateObj.getMonth()];
             return `${hari}, ${d} ${bulan} ${y}`;
         }
         function escapeHtml(text) {
-            if (!text) return '';
-            return text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+            if (text === null || text === undefined) return '';
+            return String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
         }
     </script>
 </body>
